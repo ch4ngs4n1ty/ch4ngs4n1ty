@@ -14,7 +14,7 @@ I'm interested in software engineering, data engineering, data science, and AI/M
 
 ### [PlayIQ — Sports Analytics](https://github.com/ch4ngs4n1ty/Sports-Data-Visualization)
 
-A six-league dashboard with matchup analysis, live game views, and transparent statistical projections. A separate XGBoost pipeline models MLB first-five-innings outcomes.
+A multi-sport dashboard with matchup analysis, live game views, and transparent statistical projections. A separate XGBoost pipeline models MLB first-five-innings outcomes. The live site offers MLB, NBA, WNBA, NFL, and NHL; NCAAB is marked coming soon.
 
 **React · JavaScript · Node.js · Python · XGBoost**  
 [Explore the live dashboard](https://sports-data-visualization.vercel.app/) · [Architecture and setup](https://github.com/ch4ngs4n1ty/Sports-Data-Visualization#architecture-notes)
