@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Ethan Chang — a constellation of software, data and AI</title>
+<desc id="desc">An original celestial atlas in cream, gold and rust. Connected stars trace a branching system around an EC monogram, echoing Ethan's portfolio.</desc>
+<rect width="1200" height="440" rx="4" fill="#0c0a09"/>
+<rect x="18" y="18" width="1164" height="404" rx="2" fill="none" stroke="#c9a84c" stroke-opacity=".35"/>
+<path d="M48 62H112M48 62V126M1152 378H1088M1152 378V314" fill="none" stroke="#c9a84c" stroke-opacity=".6"/>
+<g fill="#a39c91" opacity=".5"><circle cx="540" cy="58" r="1.5"/><circle cx="587" cy="152" r="1"/><circle cx="1098" cy="92" r="1.5"/><circle cx="1037" cy="351" r="1"/><circle cx="640" cy="367" r="1.5"/><circle cx="1085" cy="260" r="1"/><circle cx="574" cy="308" r="1"/><circle cx="970" cy="59" r="1"/><circle cx="738" cy="60" r="1.5"/><circle cx="1112" cy="342" r="1.5"/></g>
+<g font-family="monospace" fill="#c9a84c" font-size="15" letter-spacing="3"><text x="76" y="101">SOFTWARE / DATA / AI</text></g>
+<text x="72" y="195" fill="#f2efe9" font-family="Georgia,serif" font-size="70">Ethan Chang</text>
+<path d="M76 225H462" stroke="#c9a84c" stroke-opacity=".45"/>
+<text x="76" y="267" fill="#f2efe9" font-family="Georgia,serif" font-size="26">Connecting ideas. Building systems.</text>
+<text x="76" y="335" fill="#a39c91" font-family="monospace" font-size="16" letter-spacing="1.5">COMPUTER SCIENCE · RIT · 2027</text>
+<g transform="translate(865 220)">
+<circle r="147" fill="none" stroke="#c9a84c" stroke-opacity=".24"/>
+<circle r="104" fill="none" stroke="#c9a84c" stroke-opacity=".15" stroke-dasharray="2 9"/>
+<path d="M0 -163V-137M0 137V163M-163 0H-137M137 0H163" stroke="#c9a84c" stroke-opacity=".55"/>
+<path d="M-122 68L-89 -45L-25 -112L84 -78L121 42L38 114L-122 68M-89 -45L0 0L84 -78M0 0L38 114M-122 68L0 0L121 42" fill="none" stroke="#c9a84c" stroke-width="1.3" stroke-opacity=".55"/>
+<path d="M-25 -112L0 0L121 42" fill="none" stroke="#c0392b" stroke-width="2"/>
+<g fill="#c9a84c"><circle cx="-122" cy="68" r="4"/><circle cx="-89" cy="-45" r="5"/><circle cx="-25" cy="-112" r="4"/><circle cx="84" cy="-78" r="5"/><circle cx="121" cy="42" r="4"/><circle cx="38" cy="114" r="5"/></g>
+<g fill="none" stroke="#c9a84c" opacity=".4"><circle cx="-89" cy="-45" r="10"/><circle cx="84" cy="-78" r="10"/><circle cx="38" cy="114" r="10"/></g>
+<path d="M0 -38L38 0L0 38L-38 0Z" fill="#0c0a09" stroke="#c0392b"/>
+<text text-anchor="middle" y="9" font-family="Georgia,serif" font-size="27" fill="#f2efe9">EC</text>
+</g>
+<text x="865" y="399" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="4" fill="#a39c91">A CONSTELLATION OF IDEAS</text>
+</svg>
