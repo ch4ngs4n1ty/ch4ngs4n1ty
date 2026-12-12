@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/cs-focus-mobile.svg">
-  <img src="assets/constellation-atlas.svg" width="100%" alt="Ethan Chang — building breadth in computer science: algorithms, systems, software, data, AI/ML, and research. A focus map, not a skill rating.">
+  <img src="assets/cs-focus.svg" width="100%" alt="Ethan Chang — building breadth in computer science: algorithms, systems, software, data, AI/ML, and research. A focus map, not a skill rating.">
 </picture>
 
 # Hi, I'm Ethan
