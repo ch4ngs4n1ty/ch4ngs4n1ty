@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="assets/constellation-atlas.svg" width="100%" alt="Ethan Chang — software, data and AI. A gold and rust constellation atlas inspired by my portfolio.">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/cs-focus-mobile.svg">
+  <img src="assets/constellation-atlas.svg" width="100%" alt="Ethan Chang — building breadth in computer science: algorithms, systems, software, data, AI/ML, and research. A focus map, not a skill rating.">
+</picture>
 
 # Hi, I'm Ethan
 
@@ -67,4 +68,6 @@ A TypeScript/Express screening service combining price signals, company fundamen
 
 ---
 
-The constellation artwork is custom SVG, built from the colors and visual language of [my portfolio](https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/). All essential information is available as text; the illustration requires no external services or scripts.
+The six-axis diagram maps the areas I aim to develop: **algorithms, systems, software, data, AI/ML, and research**. Its balanced shape represents a goal of well-rounded growth, not measured proficiency or scores.
+
+The artwork is custom SVG, built from the colors and visual language of [my portfolio](https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/). All essential information is available as text; the illustration requires no external services or scripts.

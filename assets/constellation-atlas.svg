@@ -1,25 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
-<title id="title">Ethan Chang — a constellation of software, data and AI</title>
-<desc id="desc">An original celestial atlas in cream, gold and rust. Connected stars trace a branching system around an EC monogram, echoing Ethan's portfolio.</desc>
-<rect width="1200" height="440" rx="4" fill="#0c0a09"/>
-<rect x="18" y="18" width="1164" height="404" rx="2" fill="none" stroke="#c9a84c" stroke-opacity=".35"/>
-<path d="M48 62H112M48 62V126M1152 378H1088M1152 378V314" fill="none" stroke="#c9a84c" stroke-opacity=".6"/>
-<g fill="#a39c91" opacity=".5"><circle cx="540" cy="58" r="1.5"/><circle cx="587" cy="152" r="1"/><circle cx="1098" cy="92" r="1.5"/><circle cx="1037" cy="351" r="1"/><circle cx="640" cy="367" r="1.5"/><circle cx="1085" cy="260" r="1"/><circle cx="574" cy="308" r="1"/><circle cx="970" cy="59" r="1"/><circle cx="738" cy="60" r="1.5"/><circle cx="1112" cy="342" r="1.5"/></g>
-<g font-family="monospace" fill="#c9a84c" font-size="15" letter-spacing="3"><text x="76" y="101">SOFTWARE / DATA / AI</text></g>
-<text x="72" y="195" fill="#f2efe9" font-family="Georgia,serif" font-size="70">Ethan Chang</text>
-<path d="M76 225H462" stroke="#c9a84c" stroke-opacity=".45"/>
-<text x="76" y="267" fill="#f2efe9" font-family="Georgia,serif" font-size="26">Connecting ideas. Building systems.</text>
-<text x="76" y="335" fill="#a39c91" font-family="monospace" font-size="16" letter-spacing="1.5">COMPUTER SCIENCE · RIT · 2027</text>
-<g transform="translate(865 220)">
-<circle r="147" fill="none" stroke="#c9a84c" stroke-opacity=".24"/>
-<circle r="104" fill="none" stroke="#c9a84c" stroke-opacity=".15" stroke-dasharray="2 9"/>
-<path d="M0 -163V-137M0 137V163M-163 0H-137M137 0H163" stroke="#c9a84c" stroke-opacity=".55"/>
-<path d="M-122 68L-89 -45L-25 -112L84 -78L121 42L38 114L-122 68M-89 -45L0 0L84 -78M0 0L38 114M-122 68L0 0L121 42" fill="none" stroke="#c9a84c" stroke-width="1.3" stroke-opacity=".55"/>
-<path d="M-25 -112L0 0L121 42" fill="none" stroke="#c0392b" stroke-width="2"/>
-<g fill="#c9a84c"><circle cx="-122" cy="68" r="4"/><circle cx="-89" cy="-45" r="5"/><circle cx="-25" cy="-112" r="4"/><circle cx="84" cy="-78" r="5"/><circle cx="121" cy="42" r="4"/><circle cx="38" cy="114" r="5"/></g>
-<g fill="none" stroke="#c9a84c" opacity=".4"><circle cx="-89" cy="-45" r="10"/><circle cx="84" cy="-78" r="10"/><circle cx="38" cy="114" r="10"/></g>
-<path d="M0 -38L38 0L0 38L-38 0Z" fill="#0c0a09" stroke="#c0392b"/>
-<text text-anchor="middle" y="9" font-family="Georgia,serif" font-size="27" fill="#f2efe9">EC</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+<title id="title">Ethan Chang — building breadth in computer science</title>
+<desc id="desc">A six-axis focus diagram for algorithms, systems, software, data, AI and machine learning, and research. The balanced hexagon represents a goal of well-rounded growth, not measured skill ratings.</desc>
+<rect width="1200" height="460" rx="4" fill="#0c0a09"/>
+<rect x="16" y="16" width="1168" height="428" fill="none" stroke="#c9a84c" stroke-opacity=".35"/>
+<g transform="translate(310 230)">
+<circle r="148" fill="none" stroke="#c9a84c" stroke-opacity=".45"/>
+<path d="M0.00 -134.00L0.00 -148.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M14.53 -138.24L15.47 -147.19" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M28.90 -135.96L30.77 -144.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M42.95 -132.20L45.73 -140.76" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M56.54 -126.98L60.20 -135.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M67.00 -116.05L74.00 -128.17" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M81.70 -112.45L86.99 -119.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M93.01 -103.30L99.03 -109.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M103.30 -93.01L109.99 -99.03" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M112.45 -81.70L119.73 -86.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M116.05 -67.00L128.17 -74.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M126.98 -56.54L135.20 -60.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M132.20 -42.95L140.76 -45.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M135.96 -28.90L144.77 -30.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M138.24 -14.53L147.19 -15.47" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M134.00 -0.00L148.00 -0.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M138.24 14.53L147.19 15.47" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M135.96 28.90L144.77 30.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M132.20 42.95L140.76 45.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M126.98 56.54L135.20 60.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M116.05 67.00L128.17 74.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M112.45 81.70L119.73 86.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M103.30 93.01L109.99 99.03" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M93.01 103.30L99.03 109.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M81.70 112.45L86.99 119.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M67.00 116.05L74.00 128.17" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M56.54 126.98L60.20 135.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M42.95 132.20L45.73 140.76" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M28.90 135.96L30.77 144.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M14.53 138.24L15.47 147.19" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M0.00 134.00L0.00 148.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-14.53 138.24L-15.47 147.19" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-28.90 135.96L-30.77 144.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-42.95 132.20L-45.73 140.76" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-56.54 126.98L-60.20 135.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-67.00 116.05L-74.00 128.17" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-81.70 112.45L-86.99 119.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-93.01 103.30L-99.03 109.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-103.30 93.01L-109.99 99.03" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-112.45 81.70L-119.73 86.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-116.05 67.00L-128.17 74.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-126.98 56.54L-135.20 60.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-132.20 42.95L-140.76 45.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-135.96 28.90L-144.77 30.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-138.24 14.53L-147.19 15.47" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-134.00 0.00L-148.00 0.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-138.24 -14.53L-147.19 -15.47" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-135.96 -28.90L-144.77 -30.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-132.20 -42.95L-140.76 -45.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-126.98 -56.54L-135.20 -60.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-116.05 -67.00L-128.17 -74.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-112.45 -81.70L-119.73 -86.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-103.30 -93.01L-109.99 -99.03" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-93.01 -103.30L-99.03 -109.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-81.70 -112.45L-86.99 -119.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-67.00 -116.05L-74.00 -128.17" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-56.54 -126.98L-60.20 -135.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-42.95 -132.20L-45.73 -140.76" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-28.90 -135.96L-30.77 -144.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-14.53 -138.24L-15.47 -147.19" stroke="#c9a84c" stroke-opacity=".4"/>
+<polygon points="0.00,-42.00 36.37,-21.00 36.37,21.00 0.00,42.00 -36.37,21.00 -36.37,-21.00" fill="none" stroke="#c9a84c" stroke-opacity=".2"/>
+<polygon points="0.00,-84.00 72.75,-42.00 72.75,42.00 0.00,84.00 -72.75,42.00 -72.75,-42.00" fill="none" stroke="#c9a84c" stroke-opacity=".2"/>
+<polygon points="0.00,-126.00 109.12,-63.00 109.12,63.00 0.00,126.00 -109.12,63.00 -109.12,-63.00" fill="none" stroke="#c9a84c" stroke-opacity=".2"/>
+<path d="M0 0L0.00 -126.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L109.12 -63.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L109.12 63.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L0.00 126.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L-109.12 63.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L-109.12 -63.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<polygon points="0.00,-106.00 91.80,-53.00 91.80,53.00 0.00,106.00 -91.80,53.00 -91.80,-53.00" fill="#c9a84c" fill-opacity=".10" stroke="#c9a84c" stroke-width="3"/>
+<circle cx="0.00" cy="-106.00" r="5" fill="#f2efe9"/>
+<circle cx="91.80" cy="-53.00" r="5" fill="#f2efe9"/>
+<circle cx="91.80" cy="53.00" r="5" fill="#f2efe9"/>
+<circle cx="0.00" cy="106.00" r="5" fill="#f2efe9"/>
+<circle cx="-91.80" cy="53.00" r="5" fill="#f2efe9"/>
+<circle cx="-91.80" cy="-53.00" r="5" fill="#f2efe9"/>
+<path d="M0 -25L25 0L0 25L-25 0Z" fill="#0c0a09" stroke="#c0392b" stroke-width="2"/><text y="7" text-anchor="middle" fill="#f2efe9" font-family="Georgia,serif" font-size="22">EC</text>
+<text x="0" y="-169" text-anchor="middle" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">ALGORITHMS</text>
+<text x="159" y="-79" text-anchor="start" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">SYSTEMS</text>
+<text x="159" y="92" text-anchor="start" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">SOFTWARE</text>
+<text x="0" y="187" text-anchor="middle" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">DATA</text>
+<text x="-159" y="92" text-anchor="end" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">AI / ML</text>
+<text x="-159" y="-79" text-anchor="end" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">RESEARCH</text>
 </g>
-<text x="865" y="399" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="4" fill="#a39c91">A CONSTELLATION OF IDEAS</text>
+<g text-anchor="start">
+<text x="635" y="111" fill="#c9a84c" font-family="monospace" font-size="17">SOFTWARE / DATA / AI</text>
+<text x="635" y="198" fill="#f2efe9" font-family="Georgia,serif" font-size="66">Ethan Chang</text>
+<text x="635" y="266" fill="#f2efe9" font-family="Georgia,serif" font-size="28">Building breadth. Going deeper.</text>
+<text x="635" y="325" fill="#a39c91" font-family="monospace" font-size="18">COMPUTER SCIENCE · RIT · 2027</text>
+<text x="635" y="389" fill="#c9a84c" font-family="monospace" font-size="15">A MAP OF FOCUS, ALWAYS EVOLVING</text>
+</g>
 </svg>

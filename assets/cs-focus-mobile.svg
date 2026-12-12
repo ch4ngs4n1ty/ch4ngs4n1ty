@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="760" viewBox="0 0 600 760" role="img" aria-labelledby="title desc">
+<title id="title">Ethan Chang — building breadth in computer science</title>
+<desc id="desc">A six-axis focus diagram for algorithms, systems, software, data, AI and machine learning, and research. The balanced hexagon represents a goal of well-rounded growth, not measured skill ratings.</desc>
+<rect width="600" height="760" rx="4" fill="#0c0a09"/>
+<rect x="16" y="16" width="568" height="728" fill="none" stroke="#c9a84c" stroke-opacity=".35"/>
+<g transform="translate(300 230)">
+<circle r="148" fill="none" stroke="#c9a84c" stroke-opacity=".45"/>
+<path d="M0.00 -134.00L0.00 -148.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M14.53 -138.24L15.47 -147.19" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M28.90 -135.96L30.77 -144.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M42.95 -132.20L45.73 -140.76" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M56.54 -126.98L60.20 -135.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M67.00 -116.05L74.00 -128.17" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M81.70 -112.45L86.99 -119.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M93.01 -103.30L99.03 -109.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M103.30 -93.01L109.99 -99.03" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M112.45 -81.70L119.73 -86.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M116.05 -67.00L128.17 -74.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M126.98 -56.54L135.20 -60.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M132.20 -42.95L140.76 -45.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M135.96 -28.90L144.77 -30.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M138.24 -14.53L147.19 -15.47" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M134.00 -0.00L148.00 -0.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M138.24 14.53L147.19 15.47" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M135.96 28.90L144.77 30.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M132.20 42.95L140.76 45.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M126.98 56.54L135.20 60.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M116.05 67.00L128.17 74.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M112.45 81.70L119.73 86.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M103.30 93.01L109.99 99.03" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M93.01 103.30L99.03 109.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M81.70 112.45L86.99 119.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M67.00 116.05L74.00 128.17" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M56.54 126.98L60.20 135.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M42.95 132.20L45.73 140.76" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M28.90 135.96L30.77 144.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M14.53 138.24L15.47 147.19" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M0.00 134.00L0.00 148.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-14.53 138.24L-15.47 147.19" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-28.90 135.96L-30.77 144.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-42.95 132.20L-45.73 140.76" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-56.54 126.98L-60.20 135.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-67.00 116.05L-74.00 128.17" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-81.70 112.45L-86.99 119.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-93.01 103.30L-99.03 109.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-103.30 93.01L-109.99 99.03" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-112.45 81.70L-119.73 86.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-116.05 67.00L-128.17 74.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-126.98 56.54L-135.20 60.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-132.20 42.95L-140.76 45.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-135.96 28.90L-144.77 30.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-138.24 14.53L-147.19 15.47" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-134.00 0.00L-148.00 0.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-138.24 -14.53L-147.19 -15.47" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-135.96 -28.90L-144.77 -30.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-132.20 -42.95L-140.76 -45.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-126.98 -56.54L-135.20 -60.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-116.05 -67.00L-128.17 -74.00" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-112.45 -81.70L-119.73 -86.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-103.30 -93.01L-109.99 -99.03" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-93.01 -103.30L-99.03 -109.99" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-81.70 -112.45L-86.99 -119.73" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-67.00 -116.05L-74.00 -128.17" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-56.54 -126.98L-60.20 -135.20" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-42.95 -132.20L-45.73 -140.76" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-28.90 -135.96L-30.77 -144.77" stroke="#c9a84c" stroke-opacity=".4"/>
+<path d="M-14.53 -138.24L-15.47 -147.19" stroke="#c9a84c" stroke-opacity=".4"/>
+<polygon points="0.00,-42.00 36.37,-21.00 36.37,21.00 0.00,42.00 -36.37,21.00 -36.37,-21.00" fill="none" stroke="#c9a84c" stroke-opacity=".2"/>
+<polygon points="0.00,-84.00 72.75,-42.00 72.75,42.00 0.00,84.00 -72.75,42.00 -72.75,-42.00" fill="none" stroke="#c9a84c" stroke-opacity=".2"/>
+<polygon points="0.00,-126.00 109.12,-63.00 109.12,63.00 0.00,126.00 -109.12,63.00 -109.12,-63.00" fill="none" stroke="#c9a84c" stroke-opacity=".2"/>
+<path d="M0 0L0.00 -126.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L109.12 -63.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L109.12 63.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L0.00 126.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L-109.12 63.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<path d="M0 0L-109.12 -63.00" stroke="#c9a84c" stroke-opacity=".25"/>
+<polygon points="0.00,-106.00 91.80,-53.00 91.80,53.00 0.00,106.00 -91.80,53.00 -91.80,-53.00" fill="#c9a84c" fill-opacity=".10" stroke="#c9a84c" stroke-width="3"/>
+<circle cx="0.00" cy="-106.00" r="5" fill="#f2efe9"/>
+<circle cx="91.80" cy="-53.00" r="5" fill="#f2efe9"/>
+<circle cx="91.80" cy="53.00" r="5" fill="#f2efe9"/>
+<circle cx="0.00" cy="106.00" r="5" fill="#f2efe9"/>
+<circle cx="-91.80" cy="53.00" r="5" fill="#f2efe9"/>
+<circle cx="-91.80" cy="-53.00" r="5" fill="#f2efe9"/>
+<path d="M0 -25L25 0L0 25L-25 0Z" fill="#0c0a09" stroke="#c0392b" stroke-width="2"/><text y="7" text-anchor="middle" fill="#f2efe9" font-family="Georgia,serif" font-size="22">EC</text>
+<text x="0" y="-169" text-anchor="middle" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">ALGORITHMS</text>
+<text x="159" y="-79" text-anchor="start" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">SYSTEMS</text>
+<text x="159" y="92" text-anchor="start" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">SOFTWARE</text>
+<text x="0" y="187" text-anchor="middle" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">DATA</text>
+<text x="-159" y="92" text-anchor="end" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">AI / ML</text>
+<text x="-159" y="-79" text-anchor="end" fill="#f2efe9" font-family="monospace" font-size="19" letter-spacing="1">RESEARCH</text>
+</g>
+<g text-anchor="middle">
+<text x="300" y="490" fill="#c9a84c" font-family="monospace" font-size="17">SOFTWARE / DATA / AI</text>
+<text x="300" y="557" fill="#f2efe9" font-family="Georgia,serif" font-size="56">Ethan Chang</text>
+<text x="300" y="610" fill="#f2efe9" font-family="Georgia,serif" font-size="26">Building breadth. Going deeper.</text>
+<text x="300" y="657" fill="#a39c91" font-family="monospace" font-size="17">COMPUTER SCIENCE · RIT · 2027</text>
+<text x="300" y="704" fill="#c9a84c" font-family="monospace" font-size="15">A MAP OF FOCUS, ALWAYS EVOLVING</text>
+</g>
+</svg>
