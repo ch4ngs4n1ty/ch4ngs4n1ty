@@ -48,13 +48,11 @@ STYLE = f"""<style>
   .mono {{ font-family: {MONO}; }}
   .label {{ font-family: {MONO}; letter-spacing: 2px; }}
   @keyframes pulse {{ 0%, 100% {{ opacity: .15; transform: scale(.8); }} 50% {{ opacity: .75; transform: scale(1.25); }} }}
-  @keyframes sweep {{ 0% {{ transform: translateX(0); opacity: 0; }} 10% {{ opacity: 1; }} 70% {{ opacity: 1; }} 100% {{ transform: translateX(var(--run, 900px)); opacity: 0; }} }}
   @keyframes blink {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: .35; }} }}
   .pulse {{ transform-box: fill-box; transform-origin: center; animation: pulse 5s ease-in-out infinite; }}
-  .shimmer {{ opacity: 0; animation: sweep 7s ease-in-out infinite; }}
   .live {{ animation: blink 2.6s ease-in-out infinite; }}
   @media (prefers-reduced-motion: reduce) {{
-    .pulse, .shimmer, .live {{ animation: none !important; }}
+    .pulse, .live {{ animation: none !important; }}
     .pulse {{ opacity: .35; }}
   }}
 </style>"""
@@ -64,8 +62,10 @@ def f(v):
     return f'{v:.2f}'.rstrip('0').rstrip('.')
 
 
-def svg(w, h, title, desc, body, extra_defs=''):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
+def svg(w, h, title, desc, body, extra_defs='', gutter=(0, 0, 0)):
+    """gutter: transparent (left, right, bottom) margins that space the paired cards, side by side or stacked."""
+    left, full_w, full_h = gutter[0], w + gutter[0] + gutter[1], h + gutter[2]
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{full_w}" height="{full_h}" viewBox="{-left} 0 {full_w} {full_h}" '
             f'role="img" aria-labelledby="title desc">\n{TOKEN_COMMENT}\n'
             f'<title id="title">{escape(title)}</title>\n<desc id="desc">{escape(desc)}</desc>\n'
             f'{STYLE}\n<defs>{extra_defs}</defs>\n'
@@ -169,26 +169,17 @@ def divider(num, label, name, W=1200):
     lab_x = 92
     rule_x0 = lab_x + mono_w(lab, lab_size, spacing) + 28
     rule_x1 = W - 70 if W <= 800 else W - 92
-    run = max(rule_x1 - rule_x0 - 120, 40)
     body = [hexagon(56, cy, 15, sw=1.5, dot_r=2.2),
             f'<circle cx="56" cy="{cy}" r="2" fill="{GOLD}"/>',
             text(lab_x, cy + lab_size * 0.36, lab, 'label', lab_size, fill=GOLD,
                  extra=f' letter-spacing="{spacing}"'),
-            f'<path d="M{f(rule_x0)} {cy}H{f(rule_x1)}" stroke="{GOLD}" stroke-opacity="{RING_OP}"/>']
-    # ticks on the rule echo the ring: short every 12px, long every 60px
-    i, x = 0, rule_x0
-    while x <= rule_x1 + 0.1:
-        t = 8 if i % 5 == 0 else 4
-        body.append(f'<path d="M{f(x)} {cy - t}V{cy}" stroke="{GOLD}" stroke-opacity="{TICK_OP}"/>')
-        x += 12
-        i += 1
-    body.append(f'<path d="M{rule_x1 + 22} {cy - 7}L{rule_x1 + 29} {cy}L{rule_x1 + 22} {cy + 7}L{rule_x1 + 15} {cy}Z" '
-                f'fill="none" stroke="{RED}" stroke-width="2"/>')
-    body.append(f'<rect class="shimmer" style="--run:{f(run)}px" x="{f(rule_x0)}" y="{cy - 1.5}" width="120" height="3" '
-                f'fill="url(#sh)"/>')
-    defs = (f'<linearGradient id="sh"><stop offset="0" stop-color="{INK}" stop-opacity="0"/>'
-            f'<stop offset=".5" stop-color="{INK}" stop-opacity=".9"/>'
-            f'<stop offset="1" stop-color="{INK}" stop-opacity="0"/></linearGradient>')
+            # a still hairline: a gold node by the label, fading toward the red diamond
+            f'<rect x="{f(rule_x0)}" y="{cy - 0.75}" width="{f(rule_x1 - rule_x0)}" height="1.5" fill="url(#rule)"/>',
+            f'<circle cx="{f(rule_x0)}" cy="{cy}" r="3" fill="{GOLD}"/>',
+            f'<path d="M{rule_x1 + 22} {cy - 7}L{rule_x1 + 29} {cy}L{rule_x1 + 22} {cy + 7}L{rule_x1 + 15} {cy}Z" '
+            f'fill="none" stroke="{RED}" stroke-width="2"/>']
+    defs = (f'<linearGradient id="rule"><stop offset="0" stop-color="{GOLD}" stop-opacity=".9"/>'
+            f'<stop offset="1" stop-color="{GOLD}" stop-opacity="{GRID_OP}"/></linearGradient>')
     write(name, svg(W, H, f'{num} / {label.title()}', f'Section divider: {label.lower()}.',
                     '\n'.join(body), defs))
 
@@ -221,17 +212,17 @@ def card_small_layout(idx, title, subtitle, slug, desc, stack, W=640, kind='PROJ
 
 
 def card_small_pair(cards):
-    """Lay out the cards that share a table row, then give them one common height."""
+    """Lay out the two cards that share a row, then give them one common height."""
     laid = [card_small_layout(*c[1:]) for c in cards]
     H = max(b for _, b in laid) + 92
-    for (name, idx, title, subtitle, slug, desc, stack), (body, _) in zip(cards, laid):
+    for (name, idx, title, subtitle, slug, desc, stack), (body, _), gutter in zip(cards, laid, ((0, 16, 0), (16, 0, 0))):
         W, pad = 640, 44
         body.append(text(pad, H - 46, slug, 'mono', 17, fill=MUTED))
         full = f'{title} — {subtitle}' if subtitle else title
-        write(name, svg(W, H, full, f'{desc} Stack: {", ".join(stack)}.', '\n'.join(body)))
+        write(name, svg(W, H, full, f'{desc} Stack: {", ".join(stack)}.', '\n'.join(body), gutter=gutter))
 
 
-def card_mobile(name, idx, kind, title, subtitle, foot, desc, stack, live=False):
+def card_mobile(name, idx, kind, title, subtitle, foot, desc, stack, live=False, gutter=(0, 0, 0)):
     """Single-column layout served to narrow screens through <picture>."""
     W, pad = 600, 44
     body, bottom = card_small_layout(idx, title, subtitle, None, desc, stack, W=W, kind=kind)
@@ -243,7 +234,7 @@ def card_mobile(name, idx, kind, title, subtitle, foot, desc, stack, live=False)
     H = bottom + 92
     body.append(text(pad, H - 46, foot, 'mono', 17, fill=MUTED))
     full = f'{title} — {subtitle}' if subtitle else title
-    write(name, svg(W, H, full, f'{desc} Stack: {", ".join(stack)}.', '\n'.join(body)))
+    write(name, svg(W, H, full, f'{desc} Stack: {", ".join(stack)}.', '\n'.join(body), gutter=gutter))
 
 
 def card_featured():
@@ -458,15 +449,72 @@ def footer(W=1200, name='readme-footer.svg'):
         'Sign-off: Building breadth. Going deeper.', '\n'.join(body)))
 
 
+# ── 6. Link buttons ─────────────────────────────────────────────────────────
+# Icons are drawn on a 24-unit grid. The LinkedIn mark is the Simple Icons (CC0) path.
+ICONS = {
+    'globe': f'<g fill="none" stroke="{GOLD}" stroke-width="2"><circle cx="12" cy="12" r="11"/>'
+             '<ellipse cx="12" cy="12" rx="4.8" ry="11"/><path d="M1 12H23M2.6 6.5H21.4M2.6 17.5H21.4"/></g>',
+    'linkedin': f'<path fill="{GOLD}" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 '
+                '1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 '
+                '4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 '
+                '13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 '
+                '24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>',
+    'mail': f'<g fill="none" stroke="{GOLD}" stroke-width="2"><rect x="1" y="3.5" width="22" height="17" rx="2"/>'
+            '<path d="M1.8 5L12 13.5L22.2 5"/></g>',
+    'arrow': f'<path d="M5 19L19 5M7.5 5H19V16.5" fill="none" stroke="{GOLD}" stroke-width="2.6"/>',
+}
+
+
+def button(name, lines, desc, icon=None, small=False):
+    """A chip (rx 3, gold .06 fill, .7 stroke) inset in a dark panel (rx 4).
+
+    Drawn at display size, so the README sets no width and every button keeps
+    the same height, padding and icon size. Contact buttons lead with an icon;
+    the small variant trails an arrow, like "REPO ↗" on the cards.
+    """
+    inset, gap, margin = 4, 8, 4  # margin: transparent space before the next button
+    size, icon_px, pad, line_h, h = (13, 10, 11, 18, 36) if small else (14, 18, 12, 18, 44)
+    h += (len(lines) - 1) * line_h
+    label_w = max(mono_w(line, size) for line in lines)
+    w = math.ceil(label_w + gap + icon_px + 2 * (pad + inset))
+    icon_x, label_x = inset + pad, inset + pad + icon_px + gap
+    if small:
+        icon_x, label_x = w - inset - pad - icon_px, inset + pad
+    body = [f'<rect width="{w}" height="{h}" rx="4" fill="{BG}"/>',
+            f'<rect x="{inset}" y="{inset}" width="{w - 2 * inset}" height="{h - 2 * inset}" rx="3" fill="{GOLD}" '
+            f'fill-opacity=".06" stroke="{GOLD}" stroke-opacity=".7"/>',
+            f'<g transform="translate({f(icon_x)} {f((h - icon_px) / 2)}) scale({icon_px / 24:.4f})">'
+            f'{ICONS[icon or "arrow"]}</g>']
+    for i, line in enumerate(lines):
+        y = h / 2 + (i - (len(lines) - 1) / 2) * line_h + size * 0.35
+        body.append(text(label_x, y, line, 'mono', size))
+    comment = TOKEN_COMMENT.replace(' Motion is disabled under prefers-reduced-motion.', '')
+    write(name, f'<svg xmlns="http://www.w3.org/2000/svg" width="{w + margin}" height="{h}" '
+                f'viewBox="0 0 {w + margin} {h}" role="img" aria-labelledby="title desc">\n{comment}\n'
+                f'<title id="title">{escape(" ".join(lines))}</title>\n<desc id="desc">{escape(desc)}</desc>\n'
+                f'<style>.mono {{ font-family: {MONO}; }}</style>\n' + '\n'.join(body) + '\n</svg>\n')
+
+
 if __name__ == '__main__':
-    divider('01', 'SELECTED WORK', 'readme-divider-work.svg')
-    divider('02', 'EXPERIENCE', 'readme-divider-experience.svg')
-    divider('03', 'TECHNICAL TOOLKIT', 'readme-divider-toolkit.svg')
-    divider('01', 'SELECTED WORK', 'readme-divider-work-mobile.svg', W=600)
-    divider('02', 'EXPERIENCE', 'readme-divider-experience-mobile.svg', W=600)
-    divider('03', 'TECHNICAL TOOLKIT', 'readme-divider-toolkit-mobile.svg', W=600)
+    divider('01', 'SELECTED WORK', 'readme-section-work.svg')
+    divider('02', 'EXPERIENCE', 'readme-section-experience.svg')
+    divider('03', 'TECHNICAL TOOLKIT', 'readme-section-toolkit.svg')
+    divider('01', 'SELECTED WORK', 'readme-section-work-mobile.svg', W=600)
+    divider('02', 'EXPERIENCE', 'readme-section-experience-mobile.svg', W=600)
+    divider('03', 'TECHNICAL TOOLKIT', 'readme-section-toolkit-mobile.svg', W=600)
+    divider('04', 'GITHUB STATS', 'readme-section-stats.svg')
+    divider('04', 'GITHUB STATS', 'readme-section-stats-mobile.svg', W=600)
+    button('readme-button-portfolio.svg', ['Portfolio'], 'Button: open the portfolio site.', icon='globe')
+    button('readme-button-linkedin.svg', ['LinkedIn'], 'Button: open the LinkedIn profile.', icon='linkedin')
+    button('readme-button-email.svg', ['Email'], 'Button: send a message.', icon='mail')
+    button('readme-button-dashboard.svg', ['Explore the live dashboard'], 'Button: open the live PlayIQ dashboard.', small=True)
+    button('readme-button-architecture.svg', ['Architecture and setup'], 'Button: open the PlayIQ architecture notes.', small=True)
+    button('readme-button-experience.svg', ['Experience, research poster, and résumé'],
+           'Button: open the experience section of the portfolio.', small=True)
+    button('readme-button-experience-mobile.svg', ['Experience, research poster,', 'and résumé'],
+           'Button: open the experience section of the portfolio.', small=True)
     card_featured()
-    card_small_pair([
+    small_cards = [
         ('readme-card-chroma.svg', '02', 'Chroma', 'Charitable Crowdfunding', 'ch4ngs4n1ty/Chroma',
          'A four-person team project connecting an Angular interface to a layered Spring Boot API.',
          ['Angular', 'TypeScript', 'Java', 'Spring Boot', 'JUnit']),
@@ -474,7 +522,10 @@ if __name__ == '__main__':
          'A five-person database project with a Python command-line interface for movie search, ratings, '
          'collections, and social recommendations.',
          ['Python', 'PostgreSQL', 'SQL']),
-    ])
+    ]
+    card_small_pair(small_cards)
+    for (name, idx, title, subtitle, slug, desc, stack), gutter in zip(small_cards, ((0, 0, 30), (0, 0, 0))):
+        card_mobile(name.replace('.svg', '-mobile.svg'), idx, 'PROJECT', title, subtitle, slug, desc, stack, gutter=gutter)
     card_wide()
     card_mobile('readme-card-playiq-mobile.svg', '01', 'FEATURED', 'PlayIQ', 'Sports Analytics',
                 'sports-data-visualization.vercel.app ↗',

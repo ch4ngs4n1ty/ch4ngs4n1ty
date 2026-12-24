@@ -9,26 +9,24 @@ I build software around data: from scientific simulation tools to sports analyti
 
 I'm interested in software engineering, data engineering, data science, and AI/ML roles starting Summer 2027.
 
-[Portfolio](https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/echang0970) · [Email](mailto:echang0970@gmail.com)
+<p>
+<a href="https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/"><img src="assets/readme-button-portfolio.svg" alt="Portfolio: open Ethan Chang's portfolio site"></a>
+<a href="https://www.linkedin.com/in/echang0970"><img src="assets/readme-button-linkedin.svg" alt="LinkedIn: open Ethan Chang's LinkedIn profile"></a>
+<a href="mailto:echang0970@gmail.com"><img src="assets/readme-button-email.svg" alt="Email: send Ethan Chang a message"></a>
+</p>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/readme-divider-work-mobile.svg"><img src="assets/readme-divider-work.svg" width="100%" alt="Section 01: Selected work"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/readme-section-work-mobile.svg"><img src="assets/readme-section-work.svg" width="100%" alt="Section 01: Selected work"></picture></p>
 
-<table>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/ch4ngs4n1ty/Sports-Data-Visualization"><picture><source media="(max-width: 600px)" srcset="assets/readme-card-playiq-mobile.svg"><img src="assets/readme-card-playiq.svg" width="100%" alt="Featured project PlayIQ — Sports Analytics. A multi-sport dashboard with matchup analysis, live game views, and transparent statistical projections; a separate XGBoost pipeline models MLB first-five-innings outcomes. The live site offers MLB, NBA, WNBA, NFL, and NHL; NCAAB is marked coming soon. Stack: React, JavaScript, Node.js, Python, XGBoost. Links to the GitHub repository."></picture></a>
-      <br>
-      <a href="https://sports-data-visualization.vercel.app/">Explore the live dashboard</a> · <a href="https://github.com/ch4ngs4n1ty/Sports-Data-Visualization#architecture-notes">Architecture and setup</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/ch4ngs4n1ty/Chroma"><img src="assets/readme-card-chroma.svg" width="100%" alt="Chroma — Charitable Crowdfunding. A four-person team project connecting an Angular interface to a layered Spring Boot API. Stack: Angular, TypeScript, Java, Spring Boot, JUnit. Links to the GitHub repository."></a></td>
-    <td width="50%"><a href="https://github.com/ch4ngs4n1ty/Movie-Database-Project"><img src="assets/readme-card-movie-database.svg" width="100%" alt="Movie Database. A five-person database project with a Python command-line interface for movie search, ratings, collections, and social recommendations. Stack: Python, PostgreSQL, SQL. Links to the GitHub repository."></a></td>
-  </tr>
-  <tr>
-    <td colspan="2"><a href="https://github.com/ch4ngs4n1ty/Stock-Market-Analysis"><picture><source media="(max-width: 600px)" srcset="assets/readme-card-stock-research-api-mobile.svg"><img src="assets/readme-card-stock-research-api.svg" width="100%" alt="Stock Research API. A TypeScript/Express screening service combining price signals, company fundamentals, and optional news sentiment, with provider fallbacks and in-memory caching. Stack: TypeScript, Express, External APIs. Links to the GitHub repository."></picture></a></td>
-  </tr>
-</table>
+<p>
+<a href="https://github.com/ch4ngs4n1ty/Sports-Data-Visualization"><picture><source media="(max-width: 600px)" srcset="assets/readme-card-playiq-mobile.svg"><img src="assets/readme-card-playiq.svg" width="100%" alt="Featured project PlayIQ — Sports Analytics. A multi-sport dashboard with matchup analysis, live game views, and transparent statistical projections; a separate XGBoost pipeline models MLB first-five-innings outcomes. The live site offers MLB, NBA, WNBA, NFL, and NHL; NCAAB is marked coming soon. Stack: React, JavaScript, Node.js, Python, XGBoost. Links to the GitHub repository."></picture></a>
+<br>
+<a href="https://sports-data-visualization.vercel.app/"><img src="assets/readme-button-dashboard.svg" alt="Explore the live dashboard for PlayIQ"></a>
+<a href="https://github.com/ch4ngs4n1ty/Sports-Data-Visualization#architecture-notes"><img src="assets/readme-button-architecture.svg" alt="Architecture and setup notes for PlayIQ"></a>
+</p>
+
+<p><a href="https://github.com/ch4ngs4n1ty/Chroma"><picture><source media="(max-width: 600px)" width="100%" srcset="assets/readme-card-chroma-mobile.svg"><img src="assets/readme-card-chroma.svg" width="50%" alt="Chroma — Charitable Crowdfunding. A four-person team project connecting an Angular interface to a layered Spring Boot API. Stack: Angular, TypeScript, Java, Spring Boot, JUnit. Links to the GitHub repository."></picture></a><a href="https://github.com/ch4ngs4n1ty/Movie-Database-Project"><picture><source media="(max-width: 600px)" width="100%" srcset="assets/readme-card-movie-database-mobile.svg"><img src="assets/readme-card-movie-database.svg" width="50%" alt="Movie Database. A five-person database project with a Python command-line interface for movie search, ratings, collections, and social recommendations. Stack: Python, PostgreSQL, SQL. Links to the GitHub repository."></picture></a></p>
+
+<p><a href="https://github.com/ch4ngs4n1ty/Stock-Market-Analysis"><picture><source media="(max-width: 600px)" srcset="assets/readme-card-stock-research-api-mobile.svg"><img src="assets/readme-card-stock-research-api.svg" width="100%" alt="Stock Research API. A TypeScript/Express screening service combining price signals, company fundamentals, and optional news sentiment, with provider fallbacks and in-memory caching. Stack: TypeScript, Express, External APIs. Links to the GitHub repository."></picture></a></p>
 
 <details>
 <summary>More systems, algorithms, and data projects</summary>
@@ -41,15 +39,23 @@ I'm interested in software engineering, data engineering, data science, and AI/M
 
 </details>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/readme-divider-experience-mobile.svg"><img src="assets/readme-divider-experience.svg" width="100%" alt="Section 02: Experience"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/readme-section-experience-mobile.svg"><img src="assets/readme-section-experience.svg" width="100%" alt="Section 02: Experience"></picture></p>
 
-<p><a href="https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/#experience"><picture><source media="(max-width: 600px)" srcset="assets/readme-experience-mobile.svg"><img src="assets/readme-experience.svg" width="100%" alt="Experience timeline. Sandia National Laboratories, R&amp;D: built a training tool that simulates data from hypothetical radioactive material releases, working with laboratory scientists. University of Pittsburgh, AIBIDS: used SQL, LLMs, and statistical modeling to study predictors of unplanned surgery after ACL reconstruction. RIT NTID Learning Center, Tutoring: taught programming and mathematics through bilingual communication with Deaf and hard-of-hearing students."></picture></a></p>
+<p>
+<a href="https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/#experience"><picture><source media="(max-width: 600px)" srcset="assets/readme-experience-mobile.svg"><img src="assets/readme-experience.svg" width="100%" alt="Experience timeline. Sandia National Laboratories, R&amp;D: built a training tool that simulates data from hypothetical radioactive material releases, working with laboratory scientists. University of Pittsburgh, AIBIDS: used SQL, LLMs, and statistical modeling to study predictors of unplanned surgery after ACL reconstruction. RIT NTID Learning Center, Tutoring: taught programming and mathematics through bilingual communication with Deaf and hard-of-hearing students."></picture></a>
+<br>
+<a href="https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/#experience"><picture><source media="(max-width: 600px)" srcset="assets/readme-button-experience-mobile.svg"><img src="assets/readme-button-experience.svg" alt="Experience, research poster, and résumé on the portfolio site"></picture></a>
+</p>
 
-[Experience, research poster, and résumé →](https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/#experience)
-
-<p><picture><source media="(max-width: 600px)" srcset="assets/readme-divider-toolkit-mobile.svg"><img src="assets/readme-divider-toolkit.svg" width="100%" alt="Section 03: Technical toolkit"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/readme-section-toolkit-mobile.svg"><img src="assets/readme-section-toolkit.svg" width="100%" alt="Section 03: Technical toolkit"></picture></p>
 
 <p><picture><source media="(max-width: 600px)" srcset="assets/readme-toolkit-mobile.svg"><img src="assets/readme-toolkit.svg" width="100%" alt="Technical toolkit. Languages: Python, Java, SQL, JavaScript, TypeScript, C, C#, R. Applications: React, Angular, Node.js, Express, Spring Boot. Data and ML: pandas, NumPy, scikit-learn, XGBoost, Matplotlib, Jupyter. Engineering: PostgreSQL, Git, GitHub Actions, Docker, JUnit, Linux."></picture></p>
+
+<p><picture><source media="(max-width: 600px)" srcset="assets/readme-section-stats-mobile.svg"><img src="assets/readme-section-stats.svg" width="100%" alt="Section 04: GitHub stats"></picture></p>
+
+<!-- github-stats-card:start (generated by assets/update_github_stats.py) -->
+<p><picture><source media="(max-width: 600px)" srcset="assets/readme-stats-mobile.svg"><img src="assets/readme-stats.svg" width="100%" alt="GitHub stats. 23 public repositories. Top languages, by primary language of 22 public, non-fork repositories: Python 8, Java 3, C 2, R 2. Also: C#, C++, CSS, JavaScript, Jupyter Notebook, Lua, TypeScript."></picture></p>
+<!-- github-stats-card:end -->
 
 <p><a href="https://ch4ngs4n1ty.github.io/My-Personal-Portfolio/"><picture><source media="(max-width: 600px)" srcset="assets/readme-footer-mobile.svg"><img src="assets/readme-footer.svg" width="100%" alt="Map legend for the six-axis header diagram: the axes are algorithms, systems, software, data, AI/ML, and research; the shape shows intended balance, a goal of well-rounded growth, not a score. Not to scale; custom SVG with no scripts. Sign-off: Building breadth. Going deeper. Computer Science, RIT, 2027. Links to the portfolio."></picture></a></p>
 
@@ -99,6 +105,13 @@ A TypeScript/Express screening service combining price signals, company fundamen
 | Applications | React, Angular, Node.js, Express, Spring Boot |
 | Data & ML | pandas, NumPy, scikit-learn, XGBoost, Matplotlib, Jupyter |
 | Engineering | PostgreSQL, Git, GitHub Actions, Docker, JUnit, Linux |
+
+### GitHub stats
+
+<!-- github-stats-text:start (generated by assets/update_github_stats.py) -->
+- **Public repositories:** 23
+- **Top languages**, by primary language of 22 public, non-fork repositories: Python (8), Java (3), C (2), R (2); also C#, C++, CSS, JavaScript, Jupyter Notebook, Lua, TypeScript
+<!-- github-stats-text:end -->
 
 ### About the artwork
 
