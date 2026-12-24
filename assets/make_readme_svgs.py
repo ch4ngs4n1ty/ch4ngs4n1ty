@@ -496,14 +496,14 @@ def button(name, lines, desc, icon=None, small=False):
 
 
 if __name__ == '__main__':
-    divider('01', 'SELECTED WORK', 'readme-divider-work.svg')
-    divider('02', 'EXPERIENCE', 'readme-divider-experience.svg')
-    divider('03', 'TECHNICAL TOOLKIT', 'readme-divider-toolkit.svg')
-    divider('01', 'SELECTED WORK', 'readme-divider-work-mobile.svg', W=600)
-    divider('02', 'EXPERIENCE', 'readme-divider-experience-mobile.svg', W=600)
-    divider('03', 'TECHNICAL TOOLKIT', 'readme-divider-toolkit-mobile.svg', W=600)
-    divider('04', 'GITHUB STATS', 'readme-divider-stats.svg')
-    divider('04', 'GITHUB STATS', 'readme-divider-stats-mobile.svg', W=600)
+    divider('01', 'SELECTED WORK', 'readme-section-work.svg')
+    divider('02', 'EXPERIENCE', 'readme-section-experience.svg')
+    divider('03', 'TECHNICAL TOOLKIT', 'readme-section-toolkit.svg')
+    divider('01', 'SELECTED WORK', 'readme-section-work-mobile.svg', W=600)
+    divider('02', 'EXPERIENCE', 'readme-section-experience-mobile.svg', W=600)
+    divider('03', 'TECHNICAL TOOLKIT', 'readme-section-toolkit-mobile.svg', W=600)
+    divider('04', 'GITHUB STATS', 'readme-section-stats.svg')
+    divider('04', 'GITHUB STATS', 'readme-section-stats-mobile.svg', W=600)
     button('readme-button-portfolio.svg', ['Portfolio'], 'Button: open the portfolio site.', icon='globe')
     button('readme-button-linkedin.svg', ['LinkedIn'], 'Button: open the LinkedIn profile.', icon='linkedin')
     button('readme-button-email.svg', ['Email'], 'Button: send a message.', icon='mail')
