@@ -48,13 +48,11 @@ STYLE = f"""<style>
   .mono {{ font-family: {MONO}; }}
   .label {{ font-family: {MONO}; letter-spacing: 2px; }}
   @keyframes pulse {{ 0%, 100% {{ opacity: .15; transform: scale(.8); }} 50% {{ opacity: .75; transform: scale(1.25); }} }}
-  @keyframes sweep {{ 0% {{ transform: translateX(0); opacity: 0; }} 10% {{ opacity: 1; }} 70% {{ opacity: 1; }} 100% {{ transform: translateX(var(--run, 900px)); opacity: 0; }} }}
   @keyframes blink {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: .35; }} }}
   .pulse {{ transform-box: fill-box; transform-origin: center; animation: pulse 5s ease-in-out infinite; }}
-  .shimmer {{ opacity: 0; animation: sweep 7s ease-in-out infinite; }}
   .live {{ animation: blink 2.6s ease-in-out infinite; }}
   @media (prefers-reduced-motion: reduce) {{
-    .pulse, .shimmer, .live {{ animation: none !important; }}
+    .pulse, .live {{ animation: none !important; }}
     .pulse {{ opacity: .35; }}
   }}
 </style>"""
@@ -171,26 +169,17 @@ def divider(num, label, name, W=1200):
     lab_x = 92
     rule_x0 = lab_x + mono_w(lab, lab_size, spacing) + 28
     rule_x1 = W - 70 if W <= 800 else W - 92
-    run = max(rule_x1 - rule_x0 - 120, 40)
     body = [hexagon(56, cy, 15, sw=1.5, dot_r=2.2),
             f'<circle cx="56" cy="{cy}" r="2" fill="{GOLD}"/>',
             text(lab_x, cy + lab_size * 0.36, lab, 'label', lab_size, fill=GOLD,
                  extra=f' letter-spacing="{spacing}"'),
-            f'<path d="M{f(rule_x0)} {cy}H{f(rule_x1)}" stroke="{GOLD}" stroke-opacity="{RING_OP}"/>']
-    # ticks on the rule echo the ring: short every 12px, long every 60px
-    i, x = 0, rule_x0
-    while x <= rule_x1 + 0.1:
-        t = 8 if i % 5 == 0 else 4
-        body.append(f'<path d="M{f(x)} {cy - t}V{cy}" stroke="{GOLD}" stroke-opacity="{TICK_OP}"/>')
-        x += 12
-        i += 1
-    body.append(f'<path d="M{rule_x1 + 22} {cy - 7}L{rule_x1 + 29} {cy}L{rule_x1 + 22} {cy + 7}L{rule_x1 + 15} {cy}Z" '
-                f'fill="none" stroke="{RED}" stroke-width="2"/>')
-    body.append(f'<rect class="shimmer" style="--run:{f(run)}px" x="{f(rule_x0)}" y="{cy - 1.5}" width="120" height="3" '
-                f'fill="url(#sh)"/>')
-    defs = (f'<linearGradient id="sh"><stop offset="0" stop-color="{INK}" stop-opacity="0"/>'
-            f'<stop offset=".5" stop-color="{INK}" stop-opacity=".9"/>'
-            f'<stop offset="1" stop-color="{INK}" stop-opacity="0"/></linearGradient>')
+            # a still hairline: a gold node by the label, fading toward the red diamond
+            f'<rect x="{f(rule_x0)}" y="{cy - 0.75}" width="{f(rule_x1 - rule_x0)}" height="1.5" fill="url(#rule)"/>',
+            f'<circle cx="{f(rule_x0)}" cy="{cy}" r="3" fill="{GOLD}"/>',
+            f'<path d="M{rule_x1 + 22} {cy - 7}L{rule_x1 + 29} {cy}L{rule_x1 + 22} {cy + 7}L{rule_x1 + 15} {cy}Z" '
+            f'fill="none" stroke="{RED}" stroke-width="2"/>']
+    defs = (f'<linearGradient id="rule"><stop offset="0" stop-color="{GOLD}" stop-opacity=".9"/>'
+            f'<stop offset="1" stop-color="{GOLD}" stop-opacity="{GRID_OP}"/></linearGradient>')
     write(name, svg(W, H, f'{num} / {label.title()}', f'Section divider: {label.lower()}.',
                     '\n'.join(body), defs))
 

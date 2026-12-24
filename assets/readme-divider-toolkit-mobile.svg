@@ -18,17 +18,15 @@
   .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
   .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; }
   @keyframes pulse { 0%, 100% { opacity: .15; transform: scale(.8); } 50% { opacity: .75; transform: scale(1.25); } }
-  @keyframes sweep { 0% { transform: translateX(0); opacity: 0; } 10% { opacity: 1; } 70% { opacity: 1; } 100% { transform: translateX(var(--run, 900px)); opacity: 0; } }
   @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
   .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 5s ease-in-out infinite; }
-  .shimmer { opacity: 0; animation: sweep 7s ease-in-out infinite; }
   .live { animation: blink 2.6s ease-in-out infinite; }
   @media (prefers-reduced-motion: reduce) {
-    .pulse, .shimmer, .live { animation: none !important; }
+    .pulse, .live { animation: none !important; }
     .pulse { opacity: .35; }
   }
 </style>
-<defs><linearGradient id="sh"><stop offset="0" stop-color="#f2efe9" stop-opacity="0"/><stop offset=".5" stop-color="#f2efe9" stop-opacity=".9"/><stop offset="1" stop-color="#f2efe9" stop-opacity="0"/></linearGradient></defs>
+<defs><linearGradient id="rule"><stop offset="0" stop-color="#c9a84c" stop-opacity=".9"/><stop offset="1" stop-color="#c9a84c" stop-opacity=".2"/></linearGradient></defs>
 <rect width="600" height="84" rx="4" fill="#0c0a09"/>
 <rect x="16" y="16" width="568" height="52" fill="none" stroke="#c9a84c" stroke-opacity=".35"/>
 <polygon points="56,27 68.99,34.5 68.99,49.5 56,57 43.01,49.5 43.01,34.5" fill="#c9a84c" fill-opacity=".10" stroke="#c9a84c" stroke-width="1.5"/>
@@ -40,13 +38,7 @@
 <circle cx="43.01" cy="34.5" r="2.2" fill="#f2efe9"/>
 <circle cx="56" cy="42" r="2" fill="#c9a84c"/>
 <text x="92" y="49.92" class="label" font-size="22" fill="#c9a84c" text-anchor="start" letter-spacing="2">03 / TECHNICAL TOOLKIT</text>
-<path d="M459.24 42H530" stroke="#c9a84c" stroke-opacity=".45"/>
-<path d="M459.24 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M471.24 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M483.24 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M495.24 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M507.24 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M519.24 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
+<rect x="459.24" y="41.25" width="70.76" height="1.5" fill="url(#rule)"/>
+<circle cx="459.24" cy="42" r="3" fill="#c9a84c"/>
 <path d="M552 35L559 42L552 49L545 42Z" fill="none" stroke="#c0392b" stroke-width="2"/>
-<rect class="shimmer" style="--run:40px" x="459.24" y="40.5" width="120" height="3" fill="url(#sh)"/>
 </svg>

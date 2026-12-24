@@ -18,17 +18,15 @@
   .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
   .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; }
   @keyframes pulse { 0%, 100% { opacity: .15; transform: scale(.8); } 50% { opacity: .75; transform: scale(1.25); } }
-  @keyframes sweep { 0% { transform: translateX(0); opacity: 0; } 10% { opacity: 1; } 70% { opacity: 1; } 100% { transform: translateX(var(--run, 900px)); opacity: 0; } }
   @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
   .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 5s ease-in-out infinite; }
-  .shimmer { opacity: 0; animation: sweep 7s ease-in-out infinite; }
   .live { animation: blink 2.6s ease-in-out infinite; }
   @media (prefers-reduced-motion: reduce) {
-    .pulse, .shimmer, .live { animation: none !important; }
+    .pulse, .live { animation: none !important; }
     .pulse { opacity: .35; }
   }
 </style>
-<defs><linearGradient id="sh"><stop offset="0" stop-color="#f2efe9" stop-opacity="0"/><stop offset=".5" stop-color="#f2efe9" stop-opacity=".9"/><stop offset="1" stop-color="#f2efe9" stop-opacity="0"/></linearGradient></defs>
+<defs><linearGradient id="rule"><stop offset="0" stop-color="#c9a84c" stop-opacity=".9"/><stop offset="1" stop-color="#c9a84c" stop-opacity=".2"/></linearGradient></defs>
 <rect width="1200" height="84" rx="4" fill="#0c0a09"/>
 <rect x="16" y="16" width="1168" height="52" fill="none" stroke="#c9a84c" stroke-opacity=".35"/>
 <polygon points="56,27 68.99,34.5 68.99,49.5 56,57 43.01,49.5 43.01,34.5" fill="#c9a84c" fill-opacity=".10" stroke="#c9a84c" stroke-width="1.5"/>
@@ -40,69 +38,7 @@
 <circle cx="43.01" cy="34.5" r="2.2" fill="#f2efe9"/>
 <circle cx="56" cy="42" r="2" fill="#c9a84c"/>
 <text x="92" y="48.84" class="label" font-size="19" fill="#c9a84c" text-anchor="start" letter-spacing="3">04 / GITHUB STATS</text>
-<path d="M368.03 42H1108" stroke="#c9a84c" stroke-opacity=".45"/>
-<path d="M368.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M380.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M392.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M404.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M416.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M428.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M440.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M452.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M464.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M476.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M488.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M500.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M512.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M524.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M536.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M548.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M560.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M572.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M584.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M596.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M608.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M620.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M632.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M644.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M656.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M668.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M680.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M692.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M704.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M716.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M728.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M740.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M752.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M764.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M776.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M788.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M800.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M812.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M824.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M836.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M848.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M860.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M872.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M884.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M896.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M908.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M920.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M932.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M944.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M956.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M968.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M980.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M992.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1004.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1016.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1028.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1040.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1052.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1064.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1076.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1088.03 34V42" stroke="#c9a84c" stroke-opacity=".4"/>
-<path d="M1100.03 38V42" stroke="#c9a84c" stroke-opacity=".4"/>
+<rect x="368.03" y="41.25" width="739.97" height="1.5" fill="url(#rule)"/>
+<circle cx="368.03" cy="42" r="3" fill="#c9a84c"/>
 <path d="M1130 35L1137 42L1130 49L1123 42Z" fill="none" stroke="#c0392b" stroke-width="2"/>
-<rect class="shimmer" style="--run:619.97px" x="368.03" y="40.5" width="120" height="3" fill="url(#sh)"/>
 </svg>
